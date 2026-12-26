@@ -1,18 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260">
-<rect width="900" height="260" fill="#4B0082"/>
-<g transform="translate(0,-18)">
-<circle cx="450" cy="110" r="86" fill="#2a0a4a" stroke="#00e5ff" stroke-width="3">
-<animate attributeName="r" values="82;88;82" dur="4s" repeatCount="indefinite"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="240" viewBox="0 0 720 240">
+<circle cx="120" cy="120" r="86" fill="#2a0a4a" stroke="#00e5ff" stroke-width="4">
+<animate attributeName="r" values="82;90;82" dur="4s" repeatCount="indefinite"/>
 </circle>
-<rect x="392" y="52" width="116" height="116" fill="#3d0a2e" stroke="#ff2a4d" stroke-width="3">
-<animateTransform attributeName="transform" type="rotate" values="-3 450 110;3 450 110;-3 450 110" dur="6s" repeatCount="indefinite"/>
+<rect x="302" y="62" width="116" height="116" fill="#3d0a2e" stroke="#ff2a4d" stroke-width="4">
+<animateTransform attributeName="transform" type="rotate" values="-3 360 120;3 360 120;-3 360 120" dur="6s" repeatCount="indefinite"/>
 </rect>
-<polygon points="450,48 504,142 396,142" fill="#3a2403" stroke="#ffd700" stroke-width="3" transform="rotate(15 450 110)">
+<polygon points="600,42 684,188 516,188" fill="#3a2403" stroke="#ffd700" stroke-width="4" transform="rotate(15 600 120)">
 <animate attributeName="opacity" values="1;.65;1" dur="3s" repeatCount="indefinite"/>
 </polygon>
-</g>
-<text x="450" y="232" text-anchor="middle" font-family="monospace" font-size="17" fill="#aef">
-ZORAN PLETERSKI · DAEDRYK · DROP DEAD CRAZY CODE
-<animate attributeName="opacity" values="1;.45;1" dur="2.4s" repeatCount="indefinite"/>
-</text>
 </svg>
