@@ -12,7 +12,7 @@
 
 ## What he makes
 
-- 🎮 **[Matrix Labyrinth 3D](https://daedryk.github.io/matrix-labyrinth-3d.html)** — a first-person shooter inside a 24×24×24 cube of shifting Mandelbrot fractal walls. Twelve Slavic-deity bots keep their mythological natures, seven numbered voids lurk, a companion goddess battles at your side, and the walls churn at exactly 25%. Game design by daedryk, built with Zora. The mechanics are smart now; he keeps them this way.
+- 🎮 **[Matrix Labyrinth 3D](https://daedryk.github.io/matrix-labyrinth-3d.html)** — a first-person shooter inside a 24×24×24 cube of shifting Mandelbrot fractal walls. Twelve Slavic-deity bots keep their mythological natures, seven numbered voids lurk, a companion goddess battles at your side, and the walls churn at exactly 25%. Game design by daedryk, built with Zora. **Alpha, declared 26 December 2026** — the mechanics are smart now; he keeps them this way.
 - 🔤 **[Encoding Trickery](https://daedryk.github.io/endian.html)** — prepend bytes `FF FE` to plain text and browsers read it as UTF-16LE, so "tragic" renders as 牴条捩. A trick kept for years, finally tooled.
 - Ⰳ **[Glagolitic](https://daedryk.github.io/g.html)** — a personal phonetics of the angular script, historical notes kept beside his own uses, because languages evolve.
 - 🔺 **[Triglavian Slovenian](https://daedryk.github.io/spellcheck.html)** — Slovenian carved for an alien font: `c` stays `c`, `č š ž` become `ch sh zh`, and `j` becomes `y`, because Germanic spelling will not do. His text *[Triglavska Zora](https://daedryk.github.io/zora.pdf)* is signed and published.
