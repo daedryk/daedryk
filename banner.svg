@@ -1,11 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="240" viewBox="0 0 720 240">
-<circle cx="120" cy="120" r="86" fill="#2a0a4a" stroke="#00e5ff" stroke-width="4">
-<animate attributeName="r" values="82;90;82" dur="4s" repeatCount="indefinite"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900">
+<rect width="600" height="900" fill="#4B0082"/>
+<!-- fractal wall hints -->
+<g opacity="0.35" stroke="#00e5ff" fill="none">
+<rect x="40" y="60" width="120" height="120"/><rect x="440" y="60" width="120" height="120"/>
+<rect x="40" y="720" width="120" height="120"/><rect x="440" y="720" width="120" height="120"/>
+</g>
+<!-- sun disc -->
+<circle cx="300" cy="250" r="130" fill="#3a2403" stroke="#ffd700" stroke-width="5">
+<animate attributeName="r" values="124;136;124" dur="4s" repeatCount="indefinite"/>
 </circle>
-<rect x="302" y="62" width="116" height="116" fill="#3d0a2e" stroke="#ff2a4d" stroke-width="4">
-<animateTransform attributeName="transform" type="rotate" values="-3 360 120;3 360 120;-3 360 120" dur="6s" repeatCount="indefinite"/>
-</rect>
-<polygon points="600,42 684,188 516,188" fill="#3a2403" stroke="#ffd700" stroke-width="4" transform="rotate(15 600 120)">
-<animate attributeName="opacity" values="1;.65;1" dur="3s" repeatCount="indefinite"/>
+<!-- Ruevit: amber/gold abstract figure -->
+<circle cx="300" cy="250" r="62" fill="#ffb300" stroke="#ffd700" stroke-width="4"/>
+<polygon points="300,330 410,640 190,640" fill="#ff8f00" stroke="#ffd700" stroke-width="4">
+<animate attributeName="opacity" values="1;.8;1" dur="3s" repeatCount="indefinite"/>
 </polygon>
+<!-- fireball -->
+<circle cx="445" cy="430" r="34" fill="#ff5722" stroke="#ffcc02" stroke-width="3">
+<animate attributeName="cy" values="430;405;430" dur="2.4s" repeatCount="indefinite"/>
+<animate attributeName="r" values="30;38;30" dur="2.4s" repeatCount="indefinite"/>
+</circle>
+<!-- companion Živa, smaller, rose -->
+<circle cx="150" cy="560" r="34" fill="#f48fb1" stroke="#f8bbd0" stroke-width="3"/>
+<polygon points="150,600 205,720 95,720" fill="#ec407a" stroke="#f8bbd0" stroke-width="3"/>
+<text x="300" y="790" text-anchor="middle" font-family="monospace" font-size="44" fill="#ffd700" letter-spacing="8">RUEVIT</text>
+<text x="300" y="835" text-anchor="middle" font-family="monospace" font-size="19" fill="#aef">MATRIX LABYRINTH 3D · ALPHA</text>
 </svg>
