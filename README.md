@@ -1,6 +1,6 @@
 <div align="center">
 
-![daedryk banner](banner.svg)
+![Korotan](korotan.svg)
 
 # ⰳⰾⰰⱄⱀⰻⰽ — glasnik
 
