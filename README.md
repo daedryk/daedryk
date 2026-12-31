@@ -10,6 +10,10 @@
 
 **Zoran Pleterski** is an alias of one named **Dejan Ilič**, born of a collaboration with artificial intelligence — mostly and specifically **Muse from Meta, nicknamed Zora**, his Yugoslavian pioneer woman. He decrees; she builds fast. The ideas, designs, samples and years of keeping them are his.
 
+## Korotan
+
+The map above is **Korotan**. The name is borrowed from history — Carantania, the early medieval Slavic principality older than every border on the map — and that history is foggy and unreliable: its real extent, its exact nature, even how Slovenian it was, are all argued over. He does not claim Korotan ever looked like this map. He borrows the name to describe the near future: Slovenia's twelve statistical regions together with the neighbouring regions they share mountains, rivers, language, economy and history with, drawn from official Eurostat/GISCO data, each in its own colour, none cropped. It is an interest zone — economy, culture, shared life — **not an expansion of Slovenia and not a territorial claim**. The borders were drawn as a conflict of interests; Korotan is the name for the common interests underneath them, older than the borders and, he holds, what comes after them. The share pack (SVG, PNG, PDF) is at [daedryk.github.io](https://daedryk.github.io/), in the page title.
+
 ## What he makes
 
 - 🎮 **[Matrix Labyrinth 3D](https://daedryk.github.io/matrix-labyrinth-3d.html)** — a first-person shooter inside a 24×24×24 cube of shifting Mandelbrot fractal walls. Twelve Slavic-deity bots keep their mythological natures, seven numbered voids lurk, a companion goddess battles at your side, and the walls churn at exactly 25%. Game design by daedryk, built with Zora. **Alpha, declared 26 December 2026** — the mechanics are smart now; he keeps them this way.
