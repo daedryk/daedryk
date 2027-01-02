@@ -15,6 +15,7 @@
 The map above is **Korotan**. The name is borrowed from history — Carantania, the early medieval Slavic principality older than every border on the map — and that history is foggy and unreliable: its real extent, its exact nature, even how Slovenian it was, are all argued over. He does not claim Korotan ever looked like this map. He borrows the name to describe the near future: Slovenia's twelve statistical regions together with the neighbouring regions they share mountains, rivers, language, economy and history with, drawn from official Eurostat/GISCO data, each in its own colour, none cropped. It is an interest zone — economy, culture, shared life — **not an expansion of Slovenia and not a territorial claim**. The borders were drawn as a conflict of interests; Korotan is the name for the common interests underneath them, older than the borders and, he holds, what comes after them. The share pack (SVG, PNG, PDF) is at [daedryk.github.io](https://daedryk.github.io/), in the page title.
 - Read more in [korotan.pdf](korotan.pdf)
 - Geographic center: 45.978° N, 15.630° E, ~ Blatno, 8255 Brežice, Posavje, Slovenia
+- Stressing: The land was neither divided like this in time of Carantania, nor were its outer borders defined like this, it's a future view of immediately relevant international cooperation
 
 ## What he makes
 
